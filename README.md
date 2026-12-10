@@ -1,1 +1,23 @@
-# management-in-professional-practice
+# Менеджмент в профессиональной деятельности РПО
+
+Учебный репозиторий с материалами, практическими, домашними и самостоятельными работами по данной дисциплине
+
+---
+
+| Параметр | Данные |
+| :--- | :--- |
+| **Студент** | Клейновский Максим |
+| **Группа** | 9/3-РПО-24 |
+| **Год** | 2026 |
+---
+
+## Структура репозитория
+
+| Папка | Содержание |
+| :--- | :--- |
+| [**Домашние работы**](https://github.com/dssssssse33ed3dj/management-in-professional-practice/tree/main/%D0%94%D0%BE%D0%BC%D0%B0%D1%88%D0%BD%D0%B8%D0%B5%20%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D1%8B) | Выполненные домашние задания (`Домашняя работа 1`, `Домашняя работа 4`) |
+| [**Материалы по парам**](https://github.com/dssssssse33ed3dj/management-in-professional-practice/tree/main/%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B8%D0%B0%D0%BB%D1%8B%20%D0%BF%D0%BE%20%D0%BF%D0%B0%D1%80%D0%B0%D0%BC) | Презентации и лекции по темам курса (RACI-матрица, Риски как объект управления) |
+| [**Практики**](https://github.com/dssssssse33ed3dj/management-in-professional-practice/tree/main/%D0%9F%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D0%BA%D0%B8) | Практические работы №1-6 (включая оценку IT-рисков и кейсы) |
+| [**Самостоятельные**](https://github.com/dssssssse33ed3dj/management-in-professional-practice/tree/main/%D0%A1%D0%B0%D0%BC%D0%BE%D1%81%D1%82%D0%BE%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5) | Самостоятельные работы по дисциплине (`Сам. работа 1`, `Сам. работа 2`) |
+
+---
